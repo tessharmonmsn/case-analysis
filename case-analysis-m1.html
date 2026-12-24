@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Analysis · Module 1</title>
+<style>
+  :root { --navy:#0B3346; --ink:#1a1a1a; --muted:#5b6770; --line:#d9dee2; --ok:#1f6f4a; --okbg:#e8f4ee; --no:#8a2a1f; --nobg:#f8ebe8; --paper:#fbf9f4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:Georgia,"Source Serif 4",serif; font-size:17px; line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 22px 48px; }
+  .eyebrow { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 6px; }
+  h1 { font-family:"Libre Baskerville",Georgia,serif; color:var(--navy); font-size:28px; line-height:1.25; margin:0 0 14px; font-weight:normal; }
+  h2 { font-family:"Libre Baskerville",Georgia,serif; color:var(--navy); font-size:20px; font-weight:normal; margin:0 0 10px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:6px; padding:22px; margin:20px 0; }
+  .attrib { font-size:14px; color:var(--muted); font-style:italic; margin:10px 0 0; }
+  audio, video { width:100%; margin-top:8px; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; color:var(--navy); font-family:Arial,Helvetica,sans-serif; font-size:14px; }
+  .transcript p { margin:10px 0; }
+  .step { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  .qt { font-weight:bold; margin:0 0 12px; }
+  .opts { display:flex; flex-direction:column; gap:8px; }
+  .opt { display:flex; gap:10px; align-items:flex-start; text-align:left; width:100%; padding:11px 14px; border:1px solid var(--line); border-radius:5px; background:#fff; font:inherit; font-size:16px; color:var(--ink); cursor:pointer; }
+  .opt:hover { border-color:var(--navy); }
+  .opt[aria-pressed="true"] { border-color:var(--navy); background:#eef2f5; }
+  .opt.right { border-color:var(--ok); background:var(--okbg); }
+  .opt.wrong { border-color:var(--no); background:var(--nobg); }
+  .opt:disabled { cursor:default; }
+  .box { flex:0 0 18px; height:18px; margin-top:3px; border:2px solid var(--navy); border-radius:3px; }
+  .opt[aria-pressed="true"] .box { background:var(--navy); }
+  .radio .box { border-radius:50%; }
+  .btn { margin-top:14px; padding:10px 22px; background:var(--navy); color:#fff; border:0; border-radius:4px; font:inherit; font-size:16px; cursor:pointer; }
+  .btn:disabled { opacity:.45; cursor:default; }
+  .fb { margin-top:14px; padding:14px 16px; border-left:4px solid var(--navy); background:#f2f5f7; display:none; }
+  .fb.show { display:block; }
+  .fb strong { color:var(--navy); }
+  .locked { opacity:.4; pointer-events:none; }
+  .take { border-left:4px solid var(--navy); }
+  .foot { font-size:13px; color:var(--muted); margin-top:26px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">Module 1 · Case Analysis</p>
+  <h1>When the History Is in the Record</h1>
+  <p>Listen to one account, then work through three questions. Nothing here is graded or saved.</p>
+  <section class="card" aria-labelledby="listen">
+    <div class="step">Step 1</div>
+    <h2 id="listen">Listen</h2>
+    <audio controls preload="metadata" src="case-m1.mp3">Your browser can't play this audio. The transcript is below.</audio>
+    <p class="attrib">A composite account. The people and details are fictional. The pattern reflects research cited in this module. Read in an AI-generated voice.</p>
+    <details class="transcript">
+      <summary>Read the transcript</summary>
+      <p>When we separated, I had a protective order against my former husband. It was in the court file. So was his arrest for assaulting me two years earlier.</p><p>By the time of the custody hearing, the order had expired. The evaluator's report described that time as "a high-conflict period" we had both moved past. The arrest wasn't mentioned at all.</p><p>The court ordered equal parenting time, including overnights.</p><p>I'm not saying he could never be a parent. I'm saying the history was in the record, and nobody explained what weight it was given. It felt like it had been treated as old news, when it was the reason I left.</p><p>Our son is nine now. I still wonder what the decision would have looked like if that history had been part of it.</p>
+    </details>
+  </section>
+  <section class="card q" data-multi="true">
+    <div class="step">Step 2 · Question 1 of 3</div>
+    <p class="qt">Select all that apply. Which items in her account are the kind of evidence the federal Kayden's Law lists for courts to consider when abuse is alleged in a custody case?</p>
+    <div class="opts"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>The protective order, even though it had expired</span></button><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>His arrest for assaulting her</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>The evaluator's description of "a high-conflict period"</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Their son's age</span></button></div>
+    <button class="btn check" disabled>Check my answer</button>
+    <div class="fb" role="status" aria-live="polite"><strong>The first two.</strong> The federal law ties grant funding to state laws requiring that evidence of past abuse by the accused parent be considered, including "any past or current protection or restraining orders" and arrests for domestic violence (34 U.S.C. § 10446(k)). An expired order is still part of that history.</div>
+  </section>
+  <section class="card q locked" data-multi="false">
+    <div class="step">Question 2 of 3</div>
+    <p class="qt">The evaluator called that time "a high-conflict period" both parents had moved past. What does that label leave out?</p>
+    <div class="opts radio"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Who was harmed, and the arrest and protective order that documented it</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Nothing, because high conflict and domestic violence mean the same thing</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Nothing, because the order had expired</span></button></div>
+    
+    <div class="fb" role="status" aria-live="polite"><strong>The first answer.</strong> "High conflict" describes disputes both parents contribute to. Domestic violence describes one parent's harm to the other. Using the first label for the second can move the history out of the analysis without anyone deciding it doesn't matter.</div>
+  </section>
+  <section class="card q locked" data-multi="false">
+    <div class="step">Question 3 of 3</div>
+    <p class="qt">This is one parent's account. What would you need before drawing a conclusion about the decision?</p>
+    <div class="opts radio"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>The full record, including the evaluator's methods and the court's findings on whether and how the history was weighed</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Nothing more, because her account is enough</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Nothing, because an expired order no longer applies</span></button></div>
+    
+    <div class="fb" role="status" aria-live="polite"><strong>The first answer.</strong> Her account raises a question. The record answers it. If the history was considered, the findings should show what weight it was given.</div>
+  </section>
+  <section class="card take locked" id="take" aria-labelledby="taket">
+    <div class="step">Step 3</div>
+    <h2 id="taket">Takeaway</h2>
+    <p>Kayden's Law is about whether the history of abuse is part of the decision. An expired order or an older arrest is still history. What matters is whether the decision shows it was weighed.</p>
+    <p>When you're done, select <strong>Complete and continue</strong> below.</p>
+  </section>
+  <p class="foot">Case Atlas, LLC · Coercive Control &amp; The Liberty Crime</p>
+</main>
+<script>
+(function () {
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section.q'));
+  var take = document.getElementById('take');
+  function unlockNext(i) { var nx = secs[i + 1] || take; if (nx) nx.classList.remove('locked'); }
+  secs.forEach(function (sec, i) {
+    var opts = sec.querySelectorAll('.opt');
+    var fb = sec.querySelector('.fb');
+    if (sec.dataset.multi === 'true') {
+      var check = sec.querySelector('.check');
+      opts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+          check.disabled = !sec.querySelector('.opt[aria-pressed="true"]');
+        });
+      });
+      check.addEventListener('click', function () {
+        opts.forEach(function (b) {
+          b.disabled = true;
+          if (b.dataset.right === 'true') b.classList.add('right');
+          else if (b.getAttribute('aria-pressed') === 'true') b.classList.add('wrong');
+        });
+        check.disabled = true; fb.classList.add('show'); unlockNext(i);
+      });
+    } else {
+      opts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          opts.forEach(function (o) { o.disabled = true; if (o.dataset.right === 'true') o.classList.add('right'); });
+          b.setAttribute('aria-pressed', 'true');
+          if (b.dataset.right !== 'true') b.classList.add('wrong');
+          fb.classList.add('show'); unlockNext(i);
+        });
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>

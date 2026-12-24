@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Analysis · Module 2</title>
+<style>
+  :root { --navy:#0B3346; --ink:#1a1a1a; --muted:#5b6770; --line:#d9dee2; --ok:#1f6f4a; --okbg:#e8f4ee; --no:#8a2a1f; --nobg:#f8ebe8; --paper:#fbf9f4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:Georgia,"Source Serif 4",serif; font-size:17px; line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 22px 48px; }
+  .eyebrow { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 6px; }
+  h1 { font-family:"Libre Baskerville",Georgia,serif; color:var(--navy); font-size:28px; line-height:1.25; margin:0 0 14px; font-weight:normal; }
+  h2 { font-family:"Libre Baskerville",Georgia,serif; color:var(--navy); font-size:20px; font-weight:normal; margin:0 0 10px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:6px; padding:22px; margin:20px 0; }
+  .attrib { font-size:14px; color:var(--muted); font-style:italic; margin:10px 0 0; }
+  audio, video { width:100%; margin-top:8px; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; color:var(--navy); font-family:Arial,Helvetica,sans-serif; font-size:14px; }
+  .transcript p { margin:10px 0; }
+  .step { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  .qt { font-weight:bold; margin:0 0 12px; }
+  .opts { display:flex; flex-direction:column; gap:8px; }
+  .opt { display:flex; gap:10px; align-items:flex-start; text-align:left; width:100%; padding:11px 14px; border:1px solid var(--line); border-radius:5px; background:#fff; font:inherit; font-size:16px; color:var(--ink); cursor:pointer; }
+  .opt:hover { border-color:var(--navy); }
+  .opt[aria-pressed="true"] { border-color:var(--navy); background:#eef2f5; }
+  .opt.right { border-color:var(--ok); background:var(--okbg); }
+  .opt.wrong { border-color:var(--no); background:var(--nobg); }
+  .opt:disabled { cursor:default; }
+  .box { flex:0 0 18px; height:18px; margin-top:3px; border:2px solid var(--navy); border-radius:3px; }
+  .opt[aria-pressed="true"] .box { background:var(--navy); }
+  .radio .box { border-radius:50%; }
+  .btn { margin-top:14px; padding:10px 22px; background:var(--navy); color:#fff; border:0; border-radius:4px; font:inherit; font-size:16px; cursor:pointer; }
+  .btn:disabled { opacity:.45; cursor:default; }
+  .fb { margin-top:14px; padding:14px 16px; border-left:4px solid var(--navy); background:#f2f5f7; display:none; }
+  .fb.show { display:block; }
+  .fb strong { color:var(--navy); }
+  .locked { opacity:.4; pointer-events:none; }
+  .take { border-left:4px solid var(--navy); }
+  .foot { font-size:13px; color:var(--muted); margin-top:26px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">Module 2 · Case Analysis</p>
+  <h1>It Didn't Feel Like Abuse</h1>
+  <p>Listen to one account, then work through three questions. Nothing here is graded or saved.</p>
+  <section class="card" aria-labelledby="listen">
+    <div class="step">Step 1</div>
+    <h2 id="listen">Listen</h2>
+    <audio controls preload="metadata" src="case-m2.mp3">Your browser can't play this audio. The transcript is below.</audio>
+    <p class="attrib">A composite account. The people and details are fictional. The pattern reflects research cited in this module. Read in an AI-generated voice.</p>
+    <details class="transcript">
+      <summary>Read the transcript</summary>
+      <p>At first it made sense. He was better with money, so both our paychecks went into an account in his name. He gave me cash for groceries and asked for the receipts.</p><p>He didn't like my sister, so I saw her less. He said my job was stressing me out, so I went part time, then quit. When I was out, he'd text to ask where I was and who I was with. If I didn't answer fast enough, he called.</p><p>None of it felt like abuse. There was never a bruise. Each thing had a reason, and some of the reasons sounded like care.</p><p>It was only after I left, and tried to rent an apartment with no credit in my own name, that I saw how much of my life he had been deciding.</p>
+    </details>
+  </section>
+  <section class="card q" data-multi="true">
+    <div class="step">Step 2 · Question 1 of 3</div>
+    <p class="qt">Select all that apply. Which coercive control tactics does her account describe?</p>
+    <div class="opts"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Economic control</span></button><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Isolation from family</span></button><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Monitoring her movements and contacts</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Physical violence</span></button></div>
+    <button class="btn check" disabled>Check my answer</button>
+    <div class="fb" role="status" aria-live="polite"><strong>The first three.</strong> Each matches a component covered in this module. None left an injury, and each came with a reason that sounded reasonable at the time.</div>
+  </section>
+  <section class="card q locked" data-multi="false">
+    <div class="step">Question 2 of 3</div>
+    <p class="qt">Why might this pattern be missed if each behavior is reviewed as a separate incident?</p>
+    <div class="opts radio"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Each behavior alone has an ordinary explanation, and the harm is in what they do together over time</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Because none of it is harmful</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Because economic abuse is never considered in court</span></button></div>
+    
+    <div class="fb" role="status" aria-live="polite"><strong>The first answer.</strong> Stark describes the core harm of coercive control as a loss of liberty that builds over time. One shared account or one check-in text doesn't show that. The combination does.</div>
+  </section>
+  <section class="card q locked" data-multi="false">
+    <div class="step">Question 3 of 3</div>
+    <p class="qt">Which single behavior in her account shows coercive control on its own?</p>
+    <div class="opts radio"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>None of them alone</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>The shared bank account</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>The texts asking where she was</span></button></div>
+    
+    <div class="fb" role="status" aria-live="polite"><strong>None of them alone.</strong> Many couples share accounts and check in with each other. Coercive control is identified by the pattern and its effect on the other person's freedom, not by any one behavior.</div>
+  </section>
+  <section class="card take locked" id="take" aria-labelledby="taket">
+    <div class="step">Step 3</div>
+    <h2 id="taket">Takeaway</h2>
+    <p>Coercive control is built from ordinary-looking pieces. Reviewed one at a time, each has an explanation. Reviewed together, the question becomes how much of one person's life the other was deciding.</p>
+    <p>When you're done, select <strong>Complete and continue</strong> below.</p>
+  </section>
+  <p class="foot">Case Atlas, LLC · Coercive Control &amp; The Liberty Crime</p>
+</main>
+<script>
+(function () {
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section.q'));
+  var take = document.getElementById('take');
+  function unlockNext(i) { var nx = secs[i + 1] || take; if (nx) nx.classList.remove('locked'); }
+  secs.forEach(function (sec, i) {
+    var opts = sec.querySelectorAll('.opt');
+    var fb = sec.querySelector('.fb');
+    if (sec.dataset.multi === 'true') {
+      var check = sec.querySelector('.check');
+      opts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+          check.disabled = !sec.querySelector('.opt[aria-pressed="true"]');
+        });
+      });
+      check.addEventListener('click', function () {
+        opts.forEach(function (b) {
+          b.disabled = true;
+          if (b.dataset.right === 'true') b.classList.add('right');
+          else if (b.getAttribute('aria-pressed') === 'true') b.classList.add('wrong');
+        });
+        check.disabled = true; fb.classList.add('show'); unlockNext(i);
+      });
+    } else {
+      opts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          opts.forEach(function (o) { o.disabled = true; if (o.dataset.right === 'true') o.classList.add('right'); });
+          b.setAttribute('aria-pressed', 'true');
+          if (b.dataset.right !== 'true') b.classList.add('wrong');
+          fb.classList.add('show'); unlockNext(i);
+        });
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>

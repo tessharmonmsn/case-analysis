@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Analysis · Module 3</title>
+<style>
+  :root { --navy:#0B3346; --ink:#1a1a1a; --muted:#5b6770; --line:#d9dee2; --ok:#1f6f4a; --okbg:#e8f4ee; --no:#8a2a1f; --nobg:#f8ebe8; --paper:#fbf9f4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:Georgia,"Source Serif 4",serif; font-size:17px; line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 22px 48px; }
+  .eyebrow { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 6px; }
+  h1 { font-family:"Libre Baskerville",Georgia,serif; color:var(--navy); font-size:28px; line-height:1.25; margin:0 0 14px; font-weight:normal; }
+  h2 { font-family:"Libre Baskerville",Georgia,serif; color:var(--navy); font-size:20px; font-weight:normal; margin:0 0 10px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:6px; padding:22px; margin:20px 0; }
+  .attrib { font-size:14px; color:var(--muted); font-style:italic; margin:10px 0 0; }
+  audio, video { width:100%; margin-top:8px; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; color:var(--navy); font-family:Arial,Helvetica,sans-serif; font-size:14px; }
+  .transcript p { margin:10px 0; }
+  .step { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  .qt { font-weight:bold; margin:0 0 12px; }
+  .opts { display:flex; flex-direction:column; gap:8px; }
+  .opt { display:flex; gap:10px; align-items:flex-start; text-align:left; width:100%; padding:11px 14px; border:1px solid var(--line); border-radius:5px; background:#fff; font:inherit; font-size:16px; color:var(--ink); cursor:pointer; }
+  .opt:hover { border-color:var(--navy); }
+  .opt[aria-pressed="true"] { border-color:var(--navy); background:#eef2f5; }
+  .opt.right { border-color:var(--ok); background:var(--okbg); }
+  .opt.wrong { border-color:var(--no); background:var(--nobg); }
+  .opt:disabled { cursor:default; }
+  .box { flex:0 0 18px; height:18px; margin-top:3px; border:2px solid var(--navy); border-radius:3px; }
+  .opt[aria-pressed="true"] .box { background:var(--navy); }
+  .radio .box { border-radius:50%; }
+  .btn { margin-top:14px; padding:10px 22px; background:var(--navy); color:#fff; border:0; border-radius:4px; font:inherit; font-size:16px; cursor:pointer; }
+  .btn:disabled { opacity:.45; cursor:default; }
+  .fb { margin-top:14px; padding:14px 16px; border-left:4px solid var(--navy); background:#f2f5f7; display:none; }
+  .fb.show { display:block; }
+  .fb strong { color:var(--navy); }
+  .locked { opacity:.4; pointer-events:none; }
+  .take { border-left:4px solid var(--navy); }
+  .foot { font-size:13px; color:var(--muted); margin-top:26px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">Module 3 · Case Analysis</p>
+  <h1>When Court Orders Go Unenforced</h1>
+  <p>Listen to one mother's account, then work through three questions. Nothing here is graded or saved.</p>
+  <section class="card" aria-labelledby="listen">
+    <div class="step">Step 1</div>
+    <h2 id="listen">Listen</h2>
+    <audio controls preload="metadata" src="case-m3.mp3">Your browser can't play this audio. The transcript is below.</audio>
+    <p class="attrib">Shared with permission. Her words, read in an AI-generated voice. Some details have been changed to protect her privacy.</p>
+    <details class="transcript">
+      <summary>Read the transcript</summary>
+      <p>For almost ten years, my custody case has been in family court. The father is an attorney who practices in that same courthouse.</p><p>At first, he agreed that our youngest child would spend every overnight with me. Later, he repeatedly withheld my court-ordered parenting time, and my relationship with my child has suffered for it.</p><p>Several judges have been disqualified. My savings are gone. Criminal charges were filed against me. They were dismissed, but they ended my career as a licensed mental health counselor.</p><p>But the deepest harm has been institutional betrayal. The system I turned to for protection, and to enforce its own orders, became part of the abuse. When orders are violated and the conduct is called contemptuous, but nothing follows, the legal system itself can become a tool of coercive control.</p>
+    </details>
+  </section>
+  <section class="card q" data-multi="true">
+    <div class="step">Step 2 · Question 1 of 3</div>
+    <p class="qt">Select all that apply. Which forms of post-separation abuse does her account describe?</p>
+    <div class="opts"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Withholding court-ordered parenting time</span></button><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Prolonged litigation that drains a parent's finances</span></button><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Damage to a parent's professional reputation and livelihood</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Physical violence</span></button></div>
+    <button class="btn check" disabled>Check my answer</button>
+    <div class="fb" role="status" aria-live="polite"><strong>The first three.</strong> Each is a post-separation tactic covered in Module 2. None of them involves a physical assault, which is why an incident-based lens can miss them.</div>
+  </section>
+  <section class="card q locked" data-multi="false">
+    <div class="step">Question 2 of 3</div>
+    <p class="qt">She calls the deepest harm "institutional betrayal." What does that term mean?</p>
+    <div class="opts radio"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Harm that happens when an institution people depend on fails to prevent or respond to wrongdoing, or causes harm itself</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Any ruling a parent disagrees with</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>A clinical diagnosis</span></button></div>
+    
+    <div class="fb" role="status" aria-live="polite"><strong>The first answer.</strong> The term comes from Smith and Freyd (2014). Their research links institutional betrayal to worse trauma symptoms than the original harm alone. An unfavorable ruling isn't institutional betrayal by itself.</div>
+  </section>
+  <section class="card q locked" data-multi="false">
+    <div class="step">Question 3 of 3</div>
+    <p class="qt">This is one parent's account. What would a professional need before treating it as a pattern?</p>
+    <div class="opts radio"><button class="opt" aria-pressed="false" data-right="true"><span class="box"></span><span>Records from several sources, including the orders, enforcement motions and rulings, and the other parent's account, showing whether violations were found and how the court responded</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Nothing more, because her account is enough</span></button><button class="opt" aria-pressed="false" data-right="false"><span class="box"></span><span>Nothing, because ten years of litigation means both parents are high-conflict</span></button></div>
+    
+    <div class="fb" role="status" aria-live="polite"><strong>The first answer.</strong> This is the multiple-sources standard from Module 5. Her account isn't a finding. A thin record isn't proof that nothing happened either.</div>
+  </section>
+  <section class="card take locked" id="take" aria-labelledby="taket">
+    <div class="step">Step 3</div>
+    <h2 id="taket">Takeaway</h2>
+    <p>Systemic DARVO works through many small decisions over time, not one ruling. An account like hers shows what that can feel like from inside a case. Whether a pattern exists is a question the full record can answer.</p>
+    <p>When you're done, select <strong>Complete and continue</strong> below.</p>
+  </section>
+  <p class="foot">Case Atlas, LLC · Coercive Control &amp; The Liberty Crime</p>
+</main>
+<script>
+(function () {
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section.q'));
+  var take = document.getElementById('take');
+  function unlockNext(i) { var nx = secs[i + 1] || take; if (nx) nx.classList.remove('locked'); }
+  secs.forEach(function (sec, i) {
+    var opts = sec.querySelectorAll('.opt');
+    var fb = sec.querySelector('.fb');
+    if (sec.dataset.multi === 'true') {
+      var check = sec.querySelector('.check');
+      opts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+          check.disabled = !sec.querySelector('.opt[aria-pressed="true"]');
+        });
+      });
+      check.addEventListener('click', function () {
+        opts.forEach(function (b) {
+          b.disabled = true;
+          if (b.dataset.right === 'true') b.classList.add('right');
+          else if (b.getAttribute('aria-pressed') === 'true') b.classList.add('wrong');
+        });
+        check.disabled = true; fb.classList.add('show'); unlockNext(i);
+      });
+    } else {
+      opts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          opts.forEach(function (o) { o.disabled = true; if (o.dataset.right === 'true') o.classList.add('right'); });
+          b.setAttribute('aria-pressed', 'true');
+          if (b.dataset.right !== 'true') b.classList.add('wrong');
+          fb.classList.add('show'); unlockNext(i);
+        });
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>
